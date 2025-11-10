@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Demo BM</string>
+    <string name="title_activity_main">Demo BM</string>
+    <string name="package_name">com.bancamia.miapp</string>
+    <string name="custom_url_scheme">com.bancamia.miapp</string>
+</resources>

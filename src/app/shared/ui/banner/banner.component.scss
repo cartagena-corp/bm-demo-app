@@ -1,0 +1,51 @@
+.banner {
+  position: fixed;
+  bottom: -100px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: 90%;
+  max-width: 400px;
+  padding: 1rem;
+  color: #fff;
+  text-align: center;
+  font-weight: 500;
+  border-radius: 10px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+  animation: slideUp 0.4s ease forwards, slideDown 0.4s ease 2.6s forwards;
+  z-index: 9999;
+}
+
+.banner--success {
+  background-color: #2dd36f;
+}
+
+.banner--error {
+  background-color: #eb445a;
+}
+
+.banner--info {
+  background-color: #2c2c2c;
+}
+
+@keyframes slideUp {
+  from {
+    bottom: -100px;
+    opacity: 0;
+  }
+  to {
+    bottom: 20px;
+    opacity: 1;
+  }
+}
+
+@keyframes slideDown {
+  from {
+    bottom: 20px;
+    opacity: 1;
+  }
+  to {
+    bottom: -100px;
+    opacity: 0;
+  }
+}

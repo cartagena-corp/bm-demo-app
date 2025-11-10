@@ -1,0 +1,66 @@
+.card_account {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid transparent;
+
+  &.cuenta {
+    border-color: var(--color-primary);
+  }
+
+  &.credito {
+    border-color: var(--color-red);
+  }
+
+  &.cdt {
+    border-color: var(--color-gray);
+  }
+
+  .card_account_header {
+    padding: 0.5rem 1rem;
+
+    &.cuenta {
+      background-color: var(--color-primary);
+    }
+
+    &.credito {
+      background-color: var(--color-red);
+    }
+
+    &.cdt {
+      background-color: var(--color-gray);
+    }
+
+    .card_account_title {
+      color: #fff;
+      font-weight: bold;
+    }
+  }
+
+  .card_account_body {
+    padding: 0.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .card_account_info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .card_account_label {
+        font-size: 1rem;
+        opacity: 0.7;
+      }
+
+      .card_account_balance {
+        font-size: 1.1rem;
+        font-weight: bold;
+
+        &.total {
+          font-size: 1rem;
+          font-weight: normal;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+<ion-content [fullscreen]="true" class="ion-padding">
+  <header class="logo_header">
+    <img src="assets/images/logo.webp" class="logo_image" alt="Logo Bancamía" />
+  </header>
+
+  <form
+    class="login_form_container"
+    [formGroup]="loginForm"
+    (ngSubmit)="onSubmit()"
+  >
+    <header>
+      <h1 class="login_form_title">¡Hola!</h1>
+      <h2 class="login_form_subtitle">Te damos la bienvenida</h2>
+    </header>
+
+    <div class="login_form_fields">
+      <div class="login_form_document">
+        <select
+          class="document_select input_custom"
+          formControlName="documentType"
+        >
+          <option value="CC">CC</option>
+          <option value="CE">CE</option>
+          <option value="TI">TI</option>
+        </select>
+
+        <input
+          class="document_input input_custom"
+          formControlName="documentNumber"
+          type="text"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          placeholder="Número de documento"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="login_form_pass">
+        <input
+          type="password"
+          placeholder="Ingresa tu clave"
+          class="input_custom"
+          formControlName="password"
+        />
+      </div>
+    </div>
+
+    <div class="login_form_actions">
+      <span>¿Olvidaste tu clave?</span>
+    </div>
+
+    <div class="login_form_button_container">
+      <button class="login_form_button_primary" type="submit">
+        Iniciar sesión
+      </button>
+      <button class="login_form_button_secondary" type="button">
+        ¿No tienes acceso? Regístrate
+      </button>
+    </div>
+  </form>
+
+  <app-loading />
+</ion-content>

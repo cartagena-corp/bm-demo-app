@@ -1,0 +1,48 @@
+<article class="product_card" [ngClass]="type">
+  <header class="product_card_header">
+    <svg
+      width="2rem"
+      height="2rem"
+      viewBox="0 0 32 32"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      [attr.stroke]="strokeColor"
+    >
+      <path
+        d="M15 17C15 15.343 13.657 14 12 14M12 14C10.343 14 9 15.343 9 17C9 18.657 10.343 20 12 20C13.657 20 15 21.343 15 23C15 24.657 13.657 26 12 26M12 14V13M12 26C10.343 26 9 24.657 9 23M12 26V27M22 31H31V29M25 26H31V24M26 21H31V19M26 16H31V14M23 11H31V9M10 6H31V1H7V6M23 20C23 13.926 18.074 9 12 9C5.926 9 1 13.926 1 20C1 26.074 5.926 31 12 31C18.074 31 23 26.074 23 20Z"
+        stroke-width="1.568"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      ></path>
+    </svg>
+    <span class="account_type" [ngClass]="type">{{ title }}</span>
+  </header>
+
+  <span class="account_number">
+    {{ number }}
+    <button
+      class="copy_button"
+      aria-label="Copiar número de cuenta"
+      (click)="copyNumber()"
+    >
+      <img
+        src="assets/icons/copy-outline.svg"
+        class="icon_copy"
+        alt="Copiar número de cuenta"
+      />
+    </button>
+  </span>
+
+  <div class="balance_container">
+    @for (item of items; track $index) {
+    <div class="balance_info">
+      <span class="balance_label">{{ item.label }}</span>
+      <span class="balance_amount" [class.total]="item.secondary">
+        {{ item.value }}
+      </span>
+    </div>
+    }
+  </div>
+</article>
+
+<app-banner />

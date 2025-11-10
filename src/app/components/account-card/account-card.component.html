@@ -1,0 +1,14 @@
+<article class="card_account" [ngClass]="type">
+  <header class="card_account_header" [ngClass]="type">
+    <span class="card_account_title">{{ title }}</span>
+  </header>
+
+  <div class="card_account_body">
+    @for (item of items; track $index) {
+    <div class="card_account_info">
+      <span class="card_account_label">{{ item.label }}</span>
+      <span class="card_account_balance" [class.total]="item.secondary">{{item.value}}</span>
+    </div>
+    }
+  </div>
+</article>

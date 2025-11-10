@@ -1,0 +1,7 @@
+{
+  "name": "Demo BM",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

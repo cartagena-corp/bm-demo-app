@@ -1,0 +1,77 @@
+.product_card {
+  border: 1.8px solid;
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 0.4rem;
+
+  &.cuenta {
+    border-color: var(--color-primary);
+  }
+
+  &.credito {
+    border-color: var(--color-red);
+  }
+
+  &.cdt {
+    border-color: var(--color-gray);
+  }
+
+  .product_card_header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.3rem;
+  }
+
+  .account_type {
+    font-size: 1.1rem;
+    font-weight: bold;
+    display: block;
+
+    &.cuenta {
+      color: var(--color-primary);
+    }
+
+    &.credito {
+      color: var(--color-red);
+    }
+
+    &.cdt {
+      color: var(--color-gray);
+    }
+  }
+
+  .account_number {
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
+    display: block;
+    opacity: 0.6;
+  }
+
+  .balance_container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+
+    .balance_info {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .balance_label {
+        font-size: 1rem;
+        opacity: 0.7;
+      }
+
+      .balance_amount {
+        font-size: 1.1rem;
+        font-weight: bold;
+
+        &.total {
+          font-size: 1rem;
+          font-weight: normal;
+        }
+      }
+    }
+  }
+}

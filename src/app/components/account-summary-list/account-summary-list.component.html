@@ -1,0 +1,15 @@
+@if (data) {
+  <div class="account-list">
+    @for (card of cards; track $index) {
+      @if (card.condition) {
+        <app-account-card
+          [type]="card.type"
+          [title]="card.title"
+          [items]="card.items"
+        />
+      }
+    }
+  </div>
+}
+
+<app-banner />
